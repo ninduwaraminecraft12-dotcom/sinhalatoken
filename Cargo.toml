@@ -10,6 +10,10 @@ members = [
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
+description = "CLI, WASM, and MCP tool measuring the Sinhala and Singlish LLM token tax relative to English"
+repository = "https://github.com/ninduwaraminecraft12-dotcom/sinhalatoken"
+keywords = ["sinhala","singlish","tokenizer","llm","wasm"]
+categories = ["command-line-utilities","text-processing"]
 
 [profile.release]
 opt-level = 3
