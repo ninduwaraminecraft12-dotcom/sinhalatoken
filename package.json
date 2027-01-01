@@ -1,0 +1,33 @@
+{
+  "name": "sinhalatoken",
+  "version": "0.1.0",
+  "description": "Zero-dependency Rust + WASM + MCP CLI measuring the Sinhala & Singlish LLM token tax vs English",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "sinhalatoken": "./bin/sinhalatoken.mjs",
+    "sinhalatoken-mcp": "./bin/sinhalatoken-mcp.mjs"
+  },
+  "exports": {
+    ".": "./js/index.mjs"
+  },
+  "scripts": {
+    "test": "node js/e2e_verify.mjs",
+    "bench": "node bin/sinhalatoken.mjs bench",
+    "mcp": "node bin/sinhalatoken-mcp.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "sinhala",
+    "singlish",
+    "tokenizer",
+    "llm",
+    "token-tax",
+    "sri-lanka",
+    "mcp",
+    "rust",
+    "wasm"
+  ]
+}

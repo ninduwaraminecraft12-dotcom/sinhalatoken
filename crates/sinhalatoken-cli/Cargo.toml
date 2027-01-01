@@ -1,0 +1,12 @@
+[package]
+name = "sinhalatoken-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "sinhalatoken"
+path = "src/main.rs"
+
+[dependencies]
+sinhalatoken-core = { path = "../sinhalatoken-core" }
